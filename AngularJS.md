@@ -26,7 +26,7 @@ https://docs.angularjs.org/guide
 
 * Data Binding : Model 과 View 사이 데이터 Sync
 
-* Controller : View 뒤의 비지니스 로직
+* Controller : View 뒤의 비지니스 로직. expression 과 directive 에 변수와 함수들을 제공한다.
 
 * Dependency Injection : 오브젝트 또는 함수 생성 및 Wire
 
