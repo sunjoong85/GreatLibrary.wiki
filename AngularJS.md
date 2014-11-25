@@ -5,9 +5,12 @@ https://docs.angularjs.org/guide
 * Template  :  HTML 과 추가적인 마크업(Tag)
 
 * Directives : HTML 확장 사용자 정의 Attribute 와 Element
-              Element : <div></div> 보통 DOM(Document Object Model)를 말함
-              Attribute :  <div name="thisIsAttribute"></div>  name, id 등의 마크업의 속성을 말함
-              확장된 Attribute : <div ng-model="user"></div> ng-model 과 같이 확장 속성
+
+      `Element : <div></div> 보통 DOM(Document Object Model)를 말함`
+
+      `Attribute :  <div name="thisIsAttribute"></div>  name, id 등의 마크업의 속성을 말함`
+
+      `확장된 Attribute : <div ng-model="user"></div> ng-model 과 같이 확장 속성`
 
 * Model   : View 또는 User Interaction 에 의해 보여지는 Data
 
