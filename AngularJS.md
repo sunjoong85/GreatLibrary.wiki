@@ -1,37 +1,37 @@
 https://docs.angularjs.org/guide
 
-[Conceptual Overview](https://docs.angularjs.org/guide/concepts)
+# [Conceptual Overview](https://docs.angularjs.org/guide/concepts)
 
-Template  :  HTML 과 추가적인 마크업(Tag)
+* Template  :  HTML 과 추가적인 마크업(Tag)
 
-Directives : HTML 확장 사용자 정의 Attribute 와 Element
-             Element : <div></div>, 보통 DOM(Document Object Model)를 말함
-             Attribute :  <div name="thisIsAttribute"></div> ,  name, id 등의 마크업의 속성을 말함
-             확장된 Attribute : <div ng-model="user"></div>  , ng-model 과 같이 확장 속성
+* Directives : HTML 확장 사용자 정의 Attribute 와 Element
+              Element : <div></div> 보통 DOM(Document Object Model)를 말함
+              Attribute :  <div name="thisIsAttribute"></div>  name, id 등의 마크업의 속성을 말함
+              확장된 Attribute : <div ng-model="user"></div> ng-model 과 같이 확장 속성
 
-Model   : View 또는 User Interaction 에 의해 보여지는 Data
+* Model   : View 또는 User Interaction 에 의해 보여지는 Data
 
-Scope   : Model 이 저장되는 Context. Controllers, directives, expressions 이 접근 가능함
+* Scope   : Model 이 저장되는 Context. Controllers, directives, expressions 이 접근 가능함
 
-Expressions : Scope 에서 접근 가능한 변수, 함수
+* Expressions : Scope 에서 접근 가능한 변수, 함수
 
-Compiler : Template 파싱, Directive 와 Expression 인스턴스화
+* Compiler : Template 파싱, Directive 와 Expression 인스턴스화
 
-Filter : 화면의 데이터를 포매팅
+* Filter : 화면의 데이터를 포매팅
 
-View : 사용자가 보는 화면(DOM)
+* View : 사용자가 보는 화면(DOM)
 
-Data Binding : Model 과 View 사이 데이터 Sync
+* Data Binding : Model 과 View 사이 데이터 Sync
 
-Controller : View 뒤의 비지니스 로직
+* Controller : View 뒤의 비지니스 로직
 
-Dependency Injection : 오브젝트 또는 함수 생성 및 Wire
+* Dependency Injection : 오브젝트 또는 함수 생성 및 Wire
 
-Injector : DI 컨테이너
+* Injector : DI 컨테이너
 
-Module : 컨테이너 for controllers, services, filters, directives
+* Module : 컨테이너 for controllers, services, filters, directives
 
-Service : 재사용 가능한 비지니스 로직 View 와 독립
+* Service : 재사용 가능한 비지니스 로직 View 와 독립
 
 
 
