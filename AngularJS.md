@@ -39,3 +39,5 @@ https://docs.angularjs.org/guide
 
 
              
+# 참고자료
+* AngularJS Performance in Large Applications : https://www.airpair.com/angularjs/posts/angularjs-performance-large-applications?utm_source=javascriptweekly&utm_medium=email
