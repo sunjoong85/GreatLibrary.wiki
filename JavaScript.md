@@ -1,0 +1,1 @@
+http://www.sitepoint.com/call-javascript-function-string-without-using-eval/
