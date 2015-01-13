@@ -4,3 +4,5 @@
 * Ember averages about 5 seconds on 3G on a Nexus 5 and about 3 seconds 3G in desktop Chrome.
 * Angular averages about 4 seconds on 3G on a Nexus 5 and about 3 seconds 3G in desktop Chrome.
 * Backbone appears to be the only framework with workable baseline performance on all connections.
+
+# http://www.vanseodesign.com/css/vertical-centering/
