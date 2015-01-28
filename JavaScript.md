@@ -7,4 +7,5 @@
 
 # http://www.vanseodesign.com/css/vertical-centering/
 
-# [JavaScript Test](http://developer.telerik.com/featured/journey-client-side-testing-javascript/?utm_source=javascriptweekly&utm_medium=email)
+# [JavaScript Test](http://developer.telerik.com/featured/journey-client-side-testing-javascript/?utm_source=javascriptweekly&utm_medium=email)  
+# [A Vision for Our Sass](http://alistapart.com/article/a-vision-for-our-sass?utm_source=CSS-Weekly&utm_campaign=Issue-147&utm_medium=email)
