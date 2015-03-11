@@ -1,0 +1,1 @@
+[More Transparent UI Code](http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/?utm_source=CSS-Weekly&utm_campaign=Issue-153&utm_medium=email)
